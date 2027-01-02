@@ -1,6 +1,6 @@
 # Tadabur Al-Qur'an
 
-Aplikasi iOS dan iPadOS untuk membaca, menelaah, dan mencatat tadabur Al-Qur'an.
+Aplikasi iOS, iPadOS, dan Android untuk membaca, menelaah, dan mencatat tadabur Al-Qur'an.
 
 ## Dukungan / Support
 
